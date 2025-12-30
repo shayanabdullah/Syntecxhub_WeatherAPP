@@ -9,7 +9,7 @@
   font-weight: 600;
 }
 
-body {
+.main-box {
   background: url(/assets/bg.jpg);
   width: 100%;
   height: 100dvh;
@@ -20,7 +20,7 @@ body {
   justify-content: center;
 }
 
-body::before {
+.main-box::before {
   content: "";
   position: absolute;
   width: 100%;
@@ -228,3 +228,14 @@ background: #191919 !important;
   width: 190px;
 }
 /* end section: message*/
+
+
+.heading {
+  width: 100%;
+  text-align: center;
+  background: #000;
+}
+
+.heading h1 {
+padding-block: 20px;
+}
