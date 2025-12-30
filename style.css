@@ -1,0 +1,230 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  color: white;
+  font-weight: 600;
+}
+
+body {
+  background: url(/assets/bg.jpg);
+  width: 100%;
+  height: 100dvh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+body::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(18px);
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+p {
+  cursor: default;
+}
+
+img {
+  user-select: none;
+  -webkit-user-drag: none;
+  pointer-events: none;
+}
+
+/* utilities */
+.regular-txt {
+  font-weight: 400;
+}
+/* utilities end */
+
+.main-container {
+  width: 100%;
+  max-width: 350px;
+  max-height: 550px;
+  height: 100%;
+  z-index: 1;
+  background: linear-gradient(
+    to top,
+    rgb(0, 0, 0, 0.15),
+    rgb(255, 255, 255, 0.15)
+  );
+  border-radius: 12px;
+  backdrop-filter: blur(120px);
+  padding: 20px;
+  border: 2px solid rgb(255, 255, 255, 0.15);
+  box-shadow: 5px 5px 5px 5px rgb(0, 0, 0, 0.1);
+}
+
+/* input container */
+.input-container {
+  position: relative;
+  margin-bottom: 25px;
+}
+
+.city-input {
+  width: 100%;
+  padding: 10px 16px;
+  border-radius: 99px;
+  border: 3px solid transparent;
+  background: rgb(0, 0, 0, 0.15);
+  outline: none;
+  font-weight: 500;
+  transition: 0.25s border;
+  padding-right: 45px;
+}
+
+.city-input:focus-within {
+  border-color: rgb(0, 0, 0, 0.15);
+}
+
+.city-input::placeholder {
+  color: rgb(255, 255, 255, 0.75);
+}
+
+.search-btn {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  display: flex;
+  border: none;
+  cursor: pointer;
+}
+
+/* end input container */
+
+/* section: weather-info */
+.weather-info {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.location-date-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.location {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.weather-summary-box {
+  display: flex;
+  justify-content: space-between;
+  align-content: center;
+}
+
+.weather-img {
+  width: 140px;
+  height: 140px;
+}
+
+.weather-summary-info {
+  text-align: end;
+}
+
+.weather-condition-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.condition-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 1.2rem;
+}
+.condition-item span,
+i {
+  font-size: 30px;
+}
+
+.forecast-item-box {
+  display: flex;
+  gap: 15px;
+  overflow-x: scroll;
+  padding-bottom: 12px;
+}
+.forecast-item-box::-webkit-scrollbar {
+  height: 8px;
+}
+.forecast-item-box::-webkit-scrollbar-track{
+  background: rgb(0, 0, 0, 0.1);
+  border-radius: 99px;
+  cursor: pointer;
+}
+
+.forecast-item-box::-webkit-scrollbar-thumb {
+  background: rgb(0, 0, 0, 0.15);
+  border-radius: 99px;
+  cursor: pointer;
+}
+
+.forecast-item {
+  min-width: 90px;
+  background: rgb(255,255,255, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px;
+  border-radius: 12px;
+  transition: .3s  background;
+  margin-top: 15%;
+}
+.forecast-item.active {
+background: #191919 !important;
+}
+
+
+
+.forecast-item:hover {
+ background: rgb(255,255,255, 0.15);
+
+}
+
+.forcast-img {
+  width: 35px;
+  height: 35px;
+}
+/* end section: weather-info */
+
+
+/* section: message */
+
+.section-message {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-top: 25%;
+}
+
+.section-message img {
+  height: 200px;
+  width: fit-content;
+}
+
+.country-txt {
+  width: 190px;
+}
+/* end section: message*/
